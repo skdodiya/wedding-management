@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../js/**/*.{ts,tsx}';
+
+@font-face {
+    font-family: 'Noto Sans Gujarati';
+    src: url('/fonts/NotoSansGujarati-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans: 'Source Sans 3', 'Noto Sans Gujarati', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Cormorant Garamond', 'Noto Sans Gujarati', ui-serif, Georgia, serif;
+    --color-wine: #7a3045;
+    --color-wine-dark: #5c2233;
+    --color-gold: #b08968;
+    --color-paper: #f7f1ea;
+    --color-ink: #3b2a2f;
+}
+
+html,
+body {
+    overflow-x: clip;
+}
+
+body {
+    font-family: var(--font-sans);
+}

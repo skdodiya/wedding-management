@@ -1,0 +1,26 @@
+{
+    "name": "VU Wedding",
+    "short_name": "VU Wedding",
+    "description": "વિવેક અને ઉન્નતિના લગ્નનું પરિવાર વ્યવસ્થાપન",
+    "start_url": "/dashboard",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#f7f1ea",
+    "theme_color": "#7a3045",
+    "lang": "gu",
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
